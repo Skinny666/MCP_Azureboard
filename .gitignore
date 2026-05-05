@@ -1,0 +1,28 @@
+# Local configuration
+config/local.ps1
+*.local.ps1
+.mcp.json
+
+# Python / MCP runtime noise
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Local archives and generated output
+archive/local-only/
+output/*
+
+# Workspace metadata
+.agents/
+.claude/
+plugins/
+
+# OS / editor noise
+*.log
+Thumbs.db
+.DS_Store
+.vscode/

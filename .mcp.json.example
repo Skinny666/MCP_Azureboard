@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "azureboard": {
+      "command": "python",
+      "args": [
+        "scripts/azureboard_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
